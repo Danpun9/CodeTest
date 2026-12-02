@@ -1,10 +1,10 @@
 # [Unrated] Good Bye, BOJ! - 35515 
 
-[문제 링크](https://www.acmicpc.net/problem/35515) 
+[문제 링크](https://acmicpc.net/problem/35515) 
 
 ### 성능 요약
 
-메모리: 11776 KB, 시간: 68 ms
+메모리: 11776 KB, 시간: 68 ms, 언어: Kotlin (JVM)
 
 ### 분류
 
@@ -12,7 +12,7 @@
 
 ### 제출 일자
 
-2026년 04월 27일 14:57:03
+2026년 04월 26일 20:30:03
 
 ### 문제 설명
 
