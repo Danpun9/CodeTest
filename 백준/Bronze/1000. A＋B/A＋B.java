@@ -9,8 +9,7 @@ public class Main {
 
         int a = Integer.parseInt(st.nextToken());
         int b = Integer.parseInt(st.nextToken());
-
-        sb.append(a + b);
-        System.out.println(sb);
+        
+        System.out.println(a+b);
     }
 }
